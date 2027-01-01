@@ -5,12 +5,11 @@
       "name": "VaultChat",
       "group": "visual",
       "required": false,
-      "reason": "Улучшенный вид чата: вкладки каналов, подложки, цветные полосы. Только отображение, необязательный",
+      "reason": "Чат по вкладкам: каждый канал отдельно, жёлтая точка — новое, крик и шёпот рядом. Только отображение, необязательный",
       "source": "url",
-      "url": "",
-      "sha256": "",
-      "available": false,
-      "badge": "В разработке"
+      "url": "https://github.com/Sh1Zu/laucnher/releases/download/vaultchat-0.1.0/vaultchat-0.1.0.jar",
+      "sha256": "b70282b872cf84b5e831505965f187f0d405be013c4dfce96a75bbc5d54ff0dc",
+      "available": true
     },
     {
       "slug": "first-person-model",
